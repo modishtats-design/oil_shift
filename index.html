@@ -1,0 +1,2552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oil Shift - Fueling Investments, Powering Growth</title>
+    <style>
+        :root {
+            --primary: #1a5276;
+            --secondary: #f39c12;
+            --accent: #2ecc71;
+            --light: #f5f5f5;
+            --dark: #333;
+            --danger: #e74c3c;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f9f9f9;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: white;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo h1 {
+            color: var(--primary);
+            font-size: 24px;
+            margin-left: 10px;
+        }
+        
+        .logo-icon {
+            color: var(--secondary);
+            font-size: 28px;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 25px;
+        }
+        
+        nav ul li a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: var(--primary);
+        }
+        
+        .auth-buttons {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .btn {
+            padding: 8px 20px;
+            border-radius: 4px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: none;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: #154360;
+        }
+        
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid var(--primary);
+            color: var(--primary);
+        }
+        
+        .btn-outline:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .btn-disabled {
+            background-color: #ccc;
+            color: #666;
+            cursor: not-allowed;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 82, 118, 0.9), rgba(26, 82, 118, 0.8)), url('https://images.unsplash.com/photo-1563720223480-8bfd732c6825?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        
+        .hero h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 20px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        
+        .btn-large {
+            padding: 12px 30px;
+            font-size: 18px;
+        }
+        
+        /* Sections */
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h2 {
+            font-size: 36px;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .section-title p {
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        /* Features */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .feature-card {
+            background: white;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .feature-icon {
+            font-size: 40px;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+        
+        .feature-card h3 {
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+        
+        /* Plans */
+        .plans {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .plan-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+        
+        .plan-header {
+            background-color: var(--primary);
+            color: white;
+            padding: 20px;
+        }
+        
+        .plan-header h3 {
+            font-size: 24px;
+        }
+        
+        .plan-price {
+            font-size: 36px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        
+        .plan-duration {
+            font-size: 14px;
+        }
+        
+        .plan-features {
+            padding: 30px;
+        }
+        
+        .plan-features ul {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+        
+        .plan-features ul li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        /* How It Works */
+        .steps {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-top: 50px;
+        }
+        
+        .step {
+            flex: 1;
+            min-width: 200px;
+            text-align: center;
+            padding: 0 20px;
+            position: relative;
+        }
+        
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0 auto 20px;
+        }
+        
+        .step:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            top: 30px;
+            right: 0;
+            width: 100%;
+            height: 2px;
+            background-color: var(--primary);
+            z-index: -1;
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .testimonial-card {
+            background: white;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+        }
+        
+        .testimonial-content {
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .testimonial-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: #ddd;
+            margin-right: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--primary);
+        }
+        
+        .testimonial-info h4 {
+            margin-bottom: 5px;
+        }
+        
+        .testimonial-info p {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--primary);
+            color: white;
+            padding: 50px 0 20px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .footer-column h3 {
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-column ul li a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column ul li a:hover {
+            color: white;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 14px;
+        }
+        
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .modal-content {
+            background-color: white;
+            border-radius: 8px;
+            width: 90%;
+            max-width: 500px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .modal-header h2 {
+            color: var(--primary);
+        }
+        
+        .close-modal {
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: #666;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 10px 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+        
+        /* Dashboard Styles */
+        .dashboard {
+            display: none;
+            min-height: 100vh;
+        }
+        
+        .dashboard-header {
+            background-color: var(--primary);
+            color: white;
+            padding: 15px 0;
+        }
+        
+        .dashboard-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .dashboard-nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        .dashboard-nav ul li {
+            margin-left: 20px;
+        }
+        
+        .dashboard-nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        .dashboard-content {
+            padding: 30px 0;
+        }
+        
+        .dashboard-section {
+            background: white;
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .stat-card {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+        
+        .stat-value {
+            font-size: 32px;
+            font-weight: bold;
+            color: var(--primary);
+            margin: 10px 0;
+        }
+        
+        .stat-label {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .investment-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .investment-table th, .investment-table td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .investment-table th {
+            background-color: #f5f5f5;
+            font-weight: 600;
+        }
+        
+        .status-pending {
+            color: var(--secondary);
+            font-weight: 500;
+        }
+        
+        .status-active {
+            color: var(--accent);
+            font-weight: 500;
+        }
+        
+        .status-completed {
+            color: var(--primary);
+            font-weight: 500;
+        }
+        
+        /* Admin Dashboard */
+        .admin-section {
+            display: none;
+        }
+        
+        .tabs {
+            display: flex;
+            border-bottom: 1px solid #ddd;
+            margin-bottom: 20px;
+        }
+        
+        .tab {
+            padding: 10px 20px;
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+        }
+        
+        .tab.active {
+            border-bottom-color: var(--primary);
+            color: var(--primary);
+            font-weight: 500;
+        }
+        
+        .tab-content {
+            display: none;
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin: 20px 0;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 0 10px 10px;
+            }
+            
+            .steps {
+                flex-direction: column;
+            }
+            
+            .step {
+                margin-bottom: 40px;
+            }
+            
+            .step:not(:last-child)::after {
+                display: none;
+            }
+        }
+        
+        /* Loading Spinner */
+        .spinner {
+            border: 4px solid rgba(0, 0, 0, 0.1);
+            border-left-color: var(--primary);
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+        
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        .wallet-info {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid var(--primary);
+        }
+        
+        .wallet-address {
+            font-family: monospace;
+            background: white;
+            padding: 10px;
+            border-radius: 4px;
+            border: 1px solid #ddd;
+            word-break: break-all;
+        }
+    </style>
+    
+    <!-- Firebase SDK -->
+    <script type="module">
+        // Import the functions you need from the SDKs you need
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+        import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, onAuthStateChanged, updatePassword } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
+        import { getFirestore, collection, doc, setDoc, getDoc, getDocs, updateDoc, query, where, orderBy, limit, addDoc, increment } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
+        
+        // Your web app's Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyBaHPMikKz6fqnvifRcSrV1p61mpf2rbV4",
+            authDomain: "oil-shift.firebaseapp.com",
+            projectId: "oil-shift",
+            storageBucket: "oil-shift.firebasestorage.app",
+            messagingSenderId: "1022845412706",
+            appId: "1:1022845412706:web:50856983a66978cc1af83b"
+        };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+        
+        // Make Firebase available globally
+        window.firebase = { auth, db, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, onAuthStateChanged, updatePassword, collection, doc, setDoc, getDoc, getDocs, updateDoc, query, where, orderBy, limit, addDoc, increment };
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">⛽</span>
+                    <h1>Oil Shift</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#plans">Investment Plans</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="auth-buttons">
+                    <button class="btn btn-outline" id="loginBtn">Login</button>
+                    <button class="btn btn-primary" id="registerBtn">Register</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Fueling Investments, Powering Growth</h2>
+            <p>Join Oil Shift to access fast capital for businesses and earn guaranteed returns through community lending.</p>
+            <button class="btn btn-primary btn-large" id="heroRegisterBtn">Get Started Today</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Is Oil Shift?</h2>
+                <p>Oil Shift is a fast-capital platform designed to support business owners and dealers, helping them access funding quickly without the delays and bureaucracy of traditional banks.</p>
+            </div>
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast Funding</h3>
+                    <p>Business owners get immediate cash to secure stock and meet supply deadlines.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Community Powered</h3>
+                    <p>Pooled funds from the community provide instant financing to verified businesses.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Guaranteed Returns</h3>
+                    <p>Earn up to 50% profit on your investment in just 30 days.</p>
+                </div>
+            </div>
+            
+            <div class="section-title" style="margin-top: 80px;">
+                <h2>Our History</h2>
+            </div>
+            <div class="feature-card" style="max-width: 800px; margin: 0 auto;">
+                <p>Oil Shift was founded on July 27, 2020, with its headquarters in Texas, USA. We started with a mission to provide fast capital to oil dealers and have since expanded to serve a diverse range of businesses including forex traders, grocery stores, financial institutions, and companies integrating AI and ML into their operations.</p>
+                <p style="margin-top: 15px;">Today, we're proud to be expanding into new regions, including Africa, bringing our innovative funding solutions to entrepreneurs worldwide.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" style="background-color: #f5f5f5;">
+        <div class="container">
+            <div class="section-title">
+                <h2>How Oil Shift Works</h2>
+                <p>Our community funding model is simple, transparent, and profitable for everyone involved.</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Community Members Contribute</h3>
+                    <p>Anyone can invest with a minimum of $10 and choose between Silver or Gold plans.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Funds Are Pooled</h3>
+                    <p>All contributions are collected into a community fund pool managed by Oil Shift.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Businesses Receive Funding</h3>
+                    <p>Verified businesses get fast capital to grow their operations.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Businesses Repay With Interest</h3>
+                    <p>Once business cycles complete, businesses repay what they borrowed plus interest.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <h3>Investors Receive Profits</h3>
+                    <p>Community members get their initial investment plus agreed profit automatically.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment Plans Section -->
+    <section id="plans">
+        <div class="container">
+            <div class="section-title">
+                <h2>Investment Plans</h2>
+                <p>Choose the plan that works best for you and start earning today.</p>
+            </div>
+            <div class="plans">
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>Silver Plan</h3>
+                        <div class="plan-price">20% Profit</div>
+                        <div class="plan-duration">30 Days</div>
+                    </div>
+                    <div class="plan-features">
+                        <ul>
+                            <li>Minimum Investment: $10</li>
+                            <li>Maximum Investment: $100</li>
+                            <li>Instant Withdrawal</li>
+                            <li>24/7 Support</li>
+                        </ul>
+                        <button class="btn btn-primary" data-plan="silver">Select Plan</button>
+                    </div>
+                </div>
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>Gold Plan</h3>
+                        <div class="plan-price">50% Profit</div>
+                        <div class="plan-duration">30 Days</div>
+                    </div>
+                    <div class="plan-features">
+                        <ul>
+                            <li>Minimum Investment: $120</li>
+                            <li>Maximum Investment: $10,000</li>
+                            <li>Instant Withdrawal</li>
+                            <li>Priority Support</li>
+                        </ul>
+                        <button class="btn btn-primary" data-plan="gold">Select Plan</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Trust Wallet Information -->
+            <div class="section-title" style="margin-top: 80px;">
+                <h2>Make Your Investment</h2>
+                <p>Send your investment to our Trust Wallet address</p>
+            </div>
+            <div class="wallet-info">
+                <h3>Trust Wallet Address</h3>
+                <div class="wallet-address" id="trustWalletAddress">Loading wallet address...</div>
+                <p style="margin-top: 10px; color: #666;">Send your investment to this address and then register your investment details below.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose" style="background-color: #f5f5f5;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Oil Shift?</h2>
+                <p>We're committed to transparency, security, and delivering consistent returns to our community.</p>
+            </div>
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Guaranteed Returns</h3>
+                    <p>Every investment comes with a guaranteed return rate. No hidden fees, no surprises. Your profits are contractually secured.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Bank-Level Security</h3>
+                    <p>Your funds and personal data are protected with enterprise-grade encryption and multi-layer security protocols.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast Payouts</h3>
+                    <p>Receive your returns immediately when your investment matures. Instant withdrawals to your bank account or crypto wallet.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✅</div>
+                    <h3>Verified Community</h3>
+                    <p>Every member goes through identity verification. Join a trusted network of real investors building wealth together.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Full Transparency</h3>
+                    <p>Track every aspect of your investment in real-time. View detailed transaction history and profit calculations anytime.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🕒</div>
+                    <h3>24/7 Support</h3>
+                    <p>Our dedicated support team is available around the clock to assist with any questions or concerns you may have.</p>
+                </div>
+            </div>
+            <div class="section-title" style="margin-top: 50px;">
+                <h3>Ready to Start Earning?</h3>
+                <p>Join 15,000+ verified members who are already earning guaranteed returns through Oil Shift. Sign up now and make your first investment.</p>
+                <button class="btn btn-primary btn-large" style="margin-top: 20px;" id="signUpBtn">Sign Up Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Investors Say</h2>
+                <p>Hear from our community of successful investors</p>
+            </div>
+            <div class="testimonials">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "I've been investing with Oil Shift for over a year now, and the returns have been consistent and reliable. The platform is easy to use, and their customer support is excellent."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">MJ</div>
+                        <div class="testimonial-info">
+                            <h4>Michael Johnson</h4>
+                            <p>Investor since 2021</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "As a small business owner, Oil Shift has provided me with the capital I needed to expand my operations. The process was fast and straightforward compared to traditional banks."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">SR</div>
+                        <div class="testimonial-info">
+                            <h4>Sarah Rodriguez</h4>
+                            <p>Business Owner</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        "The transparency and security of Oil Shift gave me the confidence to invest. I've seen consistent returns on my Gold Plan investments and plan to continue growing my portfolio."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">DK</div>
+                        <div class="testimonial-info">
+                            <h4>David Kim</h4>
+                            <p>Gold Plan Investor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Oil Shift</h3>
+                    <p>Fast-capital platform for businesses and community investors.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#plans">Plans</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li>Email: info@oilshift.com</li>
+                        <li>Phone: +1 (555) 123-4567</li>
+                        <li>Address: 123 Energy Street, Houston, TX</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Oil Shift. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Login to Your Account</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" class="form-control" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Login</button>
+            </form>
+            <p style="text-align: center; margin-top: 15px;">
+                Don't have an account? <a href="#" id="switchToRegister">Register here</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal" id="registerModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Create an Account</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="registerName">Full Name</label>
+                    <input type="text" id="registerName" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerEmail">Email</label>
+                    <input type="email" id="registerEmail" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerPassword">Password</label>
+                    <input type="password" id="registerPassword" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerPlan">Investment Plan</label>
+                    <select id="registerPlan" class="form-control" required>
+                        <option value="">Select Investment Plan</option>
+                        <option value="silver">Silver Plan (20% Profit)</option>
+                        <option value="gold">Gold Plan (50% Profit)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="registerAmount">Investment Amount ($)</label>
+                    <input type="number" id="registerAmount" class="form-control" min="10" required>
+                    <small id="amountHelp" class="form-text text-muted">Silver Plan: $10-$100, Gold Plan: $120-$10,000</small>
+                </div>
+                <div class="form-group">
+                    <label for="registerRole">Account Type</label>
+                    <select id="registerRole" class="form-control" required>
+                        <option value="">Select Account Type</option>
+                        <option value="investor">Investor</option>
+                        <option value="dealer" disabled>Fuel Dealer (Coming Soon)</option>
+                    </select>
+                </div>
+                <div class="form-group" id="referralCodeGroup">
+                    <label for="referralCode">Referral Code (Optional)</label>
+                    <input type="text" id="referralCode" class="form-control">
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Register</button>
+            </form>
+            <p style="text-align: center; margin-top: 15px;">
+                Already have an account? <a href="#" id="switchToLogin">Login here</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Investment Modal -->
+    <div class="modal" id="investmentModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="investmentModalTitle">Make Investment</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="wallet-info" style="margin-bottom: 20px;">
+                <h3>Send Payment To</h3>
+                <div class="wallet-address" id="modalWalletAddress">Loading wallet address...</div>
+            </div>
+            <form id="investmentForm">
+                <div class="form-group">
+                    <label for="investmentPlan">Selected Plan</label>
+                    <input type="text" id="investmentPlan" class="form-control" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="investmentAmount">Investment Amount ($)</label>
+                    <input type="number" id="investmentAmount" class="form-control" min="10" required>
+                    <small id="investmentMinMax"></small>
+                </div>
+                <div class="form-group">
+                    <label>Expected Return</label>
+                    <input type="text" id="expectedReturn" class="form-control" readonly>
+                </div>
+                <div class="form-group">
+                    <label>Payment Date</label>
+                    <input type="text" id="paymentDate" class="form-control" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="transactionHash">Transaction Hash (Required)</label>
+                    <input type="text" id="transactionHash" class="form-control" placeholder="Enter your transaction hash" required>
+                    <small class="form-text text-muted">After sending payment, paste the transaction hash here to verify your payment.</small>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm Investment</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- User Dashboard -->
+    <div class="dashboard" id="userDashboard">
+        <div class="dashboard-header">
+            <div class="container">
+                <div class="dashboard-nav">
+                    <div class="logo">
+                        <span class="logo-icon">⛽</span>
+                        <h1>Oil Shift</h1>
+                    </div>
+                    <ul>
+                        <li><a href="#" id="dashboardLink">Dashboard</a></li>
+                        <li><a href="#" id="investmentsLink">My Investments</a></li>
+                        <li><a href="#" id="referralsLink">Referrals</a></li>
+                        <li><a href="#" id="profileLink">Profile</a></li>
+                        <li><a href="#" id="logoutBtn">Logout</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="container dashboard-content">
+            <div class="dashboard-section" id="dashboardSection">
+                <h2>Welcome, <span id="userName"></span>!</h2>
+                <div class="stats">
+                    <div class="stat-card">
+                        <div class="stat-label">Total Balance</div>
+                        <div class="stat-value">$<span id="totalBalance">0.00</span></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Active Investments</div>
+                        <div class="stat-value" id="activeInvestments">0</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Total Profit</div>
+                        <div class="stat-value">$<span id="totalProfit">0.00</span></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Referral Earnings</div>
+                        <div class="stat-value">$<span id="referralEarnings">0.00</span></div>
+                    </div>
+                </div>
+                
+                <h3>Quick Actions</h3>
+                <div style="display: flex; gap: 15px; margin-top: 20px;">
+                    <button class="btn btn-primary" id="makeInvestmentBtn">Make Investment</button>
+                    <button class="btn btn-outline" id="withdrawBtn">Withdraw Funds</button>
+                </div>
+                
+                <h3 style="margin-top: 30px;">Active Investments</h3>
+                <table class="investment-table">
+                    <thead>
+                        <tr>
+                            <th>Plan</th>
+                            <th>Amount</th>
+                            <th>Start Date</th>
+                            <th>End Date</th>
+                            <th>Status</th>
+                            <th>Expected Return</th>
+                        </tr>
+                    </thead>
+                    <tbody id="activeInvestmentsList">
+                        <!-- Will be populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="dashboard-section" id="investmentsSection" style="display: none;">
+                <h2>My Investments</h2>
+                <table class="investment-table">
+                    <thead>
+                        <tr>
+                            <th>Plan</th>
+                            <th>Amount</th>
+                            <th>Start Date</th>
+                            <th>End Date</th>
+                            <th>Status</th>
+                            <th>Return</th>
+                        </tr>
+                    </thead>
+                    <tbody id="allInvestments">
+                        <!-- Will be populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="dashboard-section" id="referralsSection" style="display: none;">
+                <h2>My Referrals</h2>
+                <div class="stats">
+                    <div class="stat-card">
+                        <div class="stat-label">Total Referrals</div>
+                        <div class="stat-value" id="totalReferrals">0</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Referral Earnings</div>
+                        <div class="stat-value">$<span id="referralEarningsDetail">0.00</span></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Referral Code</div>
+                        <div class="stat-value" id="userReferralCode">-</div>
+                    </div>
+                </div>
+                
+                <h3>Referral Link</h3>
+                <div style="display: flex; margin: 15px 0;">
+                    <input type="text" id="referralLink" class="form-control" readonly style="flex: 1;">
+                    <button class="btn btn-primary" id="copyReferralBtn" style="margin-left: 10px;">Copy</button>
+                </div>
+                
+                <h3>Referral Structure</h3>
+                <table class="investment-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Join Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="referralList">
+                        <!-- Will be populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="dashboard-section" id="profileSection" style="display: none;">
+                <h2>My Profile</h2>
+                <form id="profileForm">
+                    <div class="form-group">
+                        <label for="profileName">Full Name</label>
+                        <input type="text" id="profileName" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="profileEmail">Email</label>
+                        <input type="email" id="profileEmail" class="form-control" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="profileRole">Account Type</label>
+                        <input type="text" id="profileRole" class="form-control" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label for="profilePassword">New Password (leave blank to keep current)</label>
+                        <input type="password" id="profilePassword" class="form-control">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Update Profile</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div class="dashboard" id="adminDashboard">
+        <div class="dashboard-header">
+            <div class="container">
+                <div class="dashboard-nav">
+                    <div class="logo">
+                        <span class="logo-icon">⛽</span>
+                        <h1>Oil Shift Admin</h1>
+                    </div>
+                    <ul>
+                        <li><a href="#" id="adminDashboardLink">Dashboard</a></li>
+                        <li><a href="#" id="adminUsersLink">Users</a></li>
+                        <li><a href="#" id="adminInvestmentsLink">Investments</a></li>
+                        <li><a href="#" id="adminSettingsLink">Settings</a></li>
+                        <li><a href="#" id="adminLogoutBtn">Logout</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="container dashboard-content">
+            <div class="admin-section" id="adminDashboardSection">
+                <h2>Admin Dashboard</h2>
+                <div class="stats">
+                    <div class="stat-card">
+                        <div class="stat-label">Total Users</div>
+                        <div class="stat-value" id="adminTotalUsers">0</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Active Investments</div>
+                        <div class="stat-value" id="adminActiveInvestments">0</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Total Funds</div>
+                        <div class="stat-value">$<span id="adminTotalFunds">0.00</span></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Pending Actions</div>
+                        <div class="stat-value" id="adminPendingActions">0</div>
+                    </div>
+                </div>
+                
+                <h3>Upcoming Payouts (Next 3 Days)</h3>
+                <table class="investment-table">
+                    <thead>
+                        <tr>
+                            <th>User</th>
+                            <th>Plan</th>
+                            <th>Amount</th>
+                            <th>Return</th>
+                            <th>Due Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="upcomingPayouts">
+                        <!-- Will be populated by JavaScript -->
+                    </tbody>
+                </table>
+                
+                <h3 style="margin-top: 30px;">Recent Activities</h3>
+                <table class="investment-table">
+                    <thead>
+                        <tr>
+                            <th>User</th>
+                            <th>Action</th>
+                            <th>Date</th>
+                            <th>Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody id="adminActivities">
+                        <!-- Will be populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="admin-section" id="adminUsersSection" style="display: none;">
+                <h2>User Management</h2>
+                <div class="tabs">
+                    <div class="tab active" data-tab="investors">Investors</div>
+                    <div class="tab" data-tab="admins">Admins</div>
+                </div>
+                
+                <div class="tab-content active" id="investorsTab">
+                    <table class="investment-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Join Date</th>
+                                <th>Status</th>
+                                <th>Balance</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminInvestorsList">
+                            <!-- Will be populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="tab-content" id="adminsTab">
+                    <div style="margin-bottom: 20px;">
+                        <button class="btn btn-primary" id="createAdminBtn">Create New Admin</button>
+                    </div>
+                    <table class="investment-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Join Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminAdminsList">
+                            <!-- Will be populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <div class="admin-section" id="adminInvestmentsSection" style="display: none;">
+                <h2>Investment Management</h2>
+                <div class="tabs">
+                    <div class="tab active" data-tab="pending">Pending</div>
+                    <div class="tab" data-tab="active">Active</div>
+                    <div class="tab" data-tab="completed">Completed</div>
+                </div>
+                
+                <div class="tab-content active" id="pendingTab">
+                    <table class="investment-table">
+                        <thead>
+                            <tr>
+                                <th>User</th>
+                                <th>Plan</th>
+                                <th>Amount</th>
+                                <th>Date</th>
+                                <th>Transaction Hash</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminPendingInvestments">
+                            <!-- Will be populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="tab-content" id="activeTab">
+                    <table class="investment-table">
+                        <thead>
+                            <tr>
+                                <th>User</th>
+                                <th>Plan</th>
+                                <th>Amount</th>
+                                <th>Start Date</th>
+                                <th>End Date</th>
+                                <th>Expected Return</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminActiveInvestmentsList">
+                            <!-- Will be populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="tab-content" id="completedTab">
+                    <table class="investment-table">
+                        <thead>
+                            <tr>
+                                <th>User</th>
+                                <th>Plan</th>
+                                <th>Amount</th>
+                                <th>Return</th>
+                                <th>End Date</th>
+                            </tr>
+                        </thead>
+                        <tbody id="adminCompletedInvestments">
+                            <!-- Will be populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <div class="admin-section" id="adminSettingsSection" style="display: none;">
+                <h2>Admin Settings</h2>
+                <div class="dashboard-section">
+                    <h3>Trust Wallet Address</h3>
+                    <form id="walletForm">
+                        <div class="form-group">
+                            <label for="adminWalletAddress">Trust Wallet Address</label>
+                            <input type="text" id="adminWalletAddress" class="form-control" required>
+                            <small class="form-text text-muted">This is the wallet address where investors will send their payments.</small>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Update Wallet Address</button>
+                    </form>
+                </div>
+                
+                <div class="dashboard-section" style="margin-top: 30px;">
+                    <h3>Create New Admin</h3>
+                    <form id="createAdminForm">
+                        <div class="form-group">
+                            <label for="newAdminName">Full Name</label>
+                            <input type="text" id="newAdminName" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="newAdminEmail">Email</label>
+                            <input type="email" id="newAdminEmail" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="newAdminPassword">Password</label>
+                            <input type="password" id="newAdminPassword" class="form-control" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Create Admin</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // App state
+        let currentUser = null;
+        let selectedPlan = null;
+        let trustWalletAddress = "0x0000000000000000000000000000000000000000"; // Default address
+
+        // DOM Elements
+        const loginModal = document.getElementById('loginModal');
+        const registerModal = document.getElementById('registerModal');
+        const investmentModal = document.getElementById('investmentModal');
+        const loginBtn = document.getElementById('loginBtn');
+        const registerBtn = document.getElementById('registerBtn');
+        const heroRegisterBtn = document.getElementById('heroRegisterBtn');
+        const signUpBtn = document.getElementById('signUpBtn');
+        const closeModalButtons = document.querySelectorAll('.close-modal');
+        const switchToRegister = document.getElementById('switchToRegister');
+        const switchToLogin = document.getElementById('switchToLogin');
+        const loginForm = document.getElementById('loginForm');
+        const registerForm = document.getElementById('registerForm');
+        const investmentForm = document.getElementById('investmentForm');
+        const walletForm = document.getElementById('walletForm');
+        const createAdminForm = document.getElementById('createAdminForm');
+        const userDashboard = document.getElementById('userDashboard');
+        const adminDashboard = document.getElementById('adminDashboard');
+        const logoutBtn = document.getElementById('logoutBtn');
+        const adminLogoutBtn = document.getElementById('adminLogoutBtn');
+        const registerRole = document.getElementById('registerRole');
+        const registerPlan = document.getElementById('registerPlan');
+        const registerAmount = document.getElementById('registerAmount');
+        const referralCodeGroup = document.getElementById('referralCodeGroup');
+        const planButtons = document.querySelectorAll('[data-plan]');
+        const makeInvestmentBtn = document.getElementById('makeInvestmentBtn');
+        const investmentPlan = document.getElementById('investmentPlan');
+        const investmentAmount = document.getElementById('investmentAmount');
+        const investmentMinMax = document.getElementById('investmentMinMax');
+        const expectedReturn = document.getElementById('expectedReturn');
+        const paymentDate = document.getElementById('paymentDate');
+        const transactionHash = document.getElementById('transactionHash');
+        const dashboardLink = document.getElementById('dashboardLink');
+        const investmentsLink = document.getElementById('investmentsLink');
+        const referralsLink = document.getElementById('referralsLink');
+        const profileLink = document.getElementById('profileLink');
+        const dashboardSection = document.getElementById('dashboardSection');
+        const investmentsSection = document.getElementById('investmentsSection');
+        const referralsSection = document.getElementById('referralsSection');
+        const profileSection = document.getElementById('profileSection');
+        const adminDashboardLink = document.getElementById('adminDashboardLink');
+        const adminUsersLink = document.getElementById('adminUsersLink');
+        const adminInvestmentsLink = document.getElementById('adminInvestmentsLink');
+        const adminSettingsLink = document.getElementById('adminSettingsLink');
+        const adminDashboardSection = document.getElementById('adminDashboardSection');
+        const adminUsersSection = document.getElementById('adminUsersSection');
+        const adminInvestmentsSection = document.getElementById('adminInvestmentsSection');
+        const adminSettingsSection = document.getElementById('adminSettingsSection');
+        const copyReferralBtn = document.getElementById('copyReferralBtn');
+        const referralLink = document.getElementById('referralLink');
+        const profileForm = document.getElementById('profileForm');
+        const tabs = document.querySelectorAll('.tab');
+        const activeInvestmentsList = document.getElementById('activeInvestmentsList');
+        const upcomingPayouts = document.getElementById('upcomingPayouts');
+        const trustWalletAddressElement = document.getElementById('trustWalletAddress');
+        const modalWalletAddress = document.getElementById('modalWalletAddress');
+        const adminWalletAddress = document.getElementById('adminWalletAddress');
+        const createAdminBtn = document.getElementById('createAdminBtn');
+
+        // Event Listeners
+        loginBtn.addEventListener('click', () => openModal(loginModal));
+        registerBtn.addEventListener('click', () => openModal(registerModal));
+        heroRegisterBtn.addEventListener('click', () => openModal(registerModal));
+        signUpBtn.addEventListener('click', () => openModal(registerModal));
+        
+        closeModalButtons.forEach(button => {
+            button.addEventListener('click', closeAllModals);
+        });
+        
+        switchToRegister.addEventListener('click', (e) => {
+            e.preventDefault();
+            closeAllModals();
+            openModal(registerModal);
+        });
+        
+        switchToLogin.addEventListener('click', (e) => {
+            e.preventDefault();
+            closeAllModals();
+            openModal(loginModal);
+        });
+        
+        registerPlan.addEventListener('change', updateAmountValidation);
+        registerAmount.addEventListener('input', updateAmountValidation);
+        
+        registerRole.addEventListener('change', function() {
+            if (this.value === 'investor') {
+                referralCodeGroup.style.display = 'block';
+            } else {
+                referralCodeGroup.style.display = 'none';
+            }
+        });
+        
+        loginForm.addEventListener('submit', handleLogin);
+        registerForm.addEventListener('submit', handleRegister);
+        investmentForm.addEventListener('submit', handleInvestment);
+        walletForm.addEventListener('submit', updateWalletAddress);
+        createAdminForm.addEventListener('submit', createNewAdmin);
+        
+        planButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                if (!currentUser) {
+                    alert('Please register or login first to make an investment.');
+                    openModal(registerModal);
+                    return;
+                }
+                selectedPlan = this.getAttribute('data-plan');
+                openInvestmentModal(selectedPlan);
+            });
+        });
+        
+        makeInvestmentBtn.addEventListener('click', () => {
+            openInvestmentModal();
+        });
+        
+        investmentAmount.addEventListener('input', updateInvestmentDetails);
+        
+        logoutBtn.addEventListener('click', handleLogout);
+        adminLogoutBtn.addEventListener('click', handleLogout);
+        
+        dashboardLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            showDashboardSection('dashboard');
+        });
+        
+        investmentsLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            showDashboardSection('investments');
+        });
+        
+        referralsLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            showDashboardSection('referrals');
+        });
+        
+        profileLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            showDashboardSection('profile');
+        });
+        
+        adminDashboardLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            showAdminSection('dashboard');
+        });
+        
+        adminUsersLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            showAdminSection('users');
+        });
+        
+        adminInvestmentsLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            showAdminSection('investments');
+        });
+        
+        adminSettingsLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            showAdminSection('settings');
+        });
+        
+        copyReferralBtn.addEventListener('click', copyReferralLink);
+        
+        profileForm.addEventListener('submit', updateProfile);
+        
+        createAdminBtn.addEventListener('click', () => {
+            document.getElementById('adminsTab').click();
+        });
+        
+        tabs.forEach(tab => {
+            tab.addEventListener('click', function() {
+                const tabName = this.getAttribute('data-tab');
+                const parentSection = this.closest('.admin-section');
+                
+                // Update active tab
+                const tabsInSection = parentSection.querySelectorAll('.tab');
+                tabsInSection.forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+                
+                // Show corresponding tab content
+                const tabContents = parentSection.querySelectorAll('.tab-content');
+                tabContents.forEach(content => {
+                    content.classList.remove('active');
+                    if (content.id === `${tabName}Tab`) {
+                        content.classList.add('active');
+                    }
+                });
+            });
+        });
+
+        // Initialize the app
+        document.addEventListener('DOMContentLoaded', function() {
+            loadTrustWalletAddress();
+            checkAuthState();
+        });
+
+        // Functions
+        function openModal(modal) {
+            modal.style.display = 'flex';
+        }
+        
+        function closeAllModals() {
+            document.querySelectorAll('.modal').forEach(modal => {
+                modal.style.display = 'none';
+            });
+        }
+        
+        function openInvestmentModal(plan = null) {
+            if (!currentUser) {
+                alert('Please login first to make an investment.');
+                openModal(loginModal);
+                return;
+            }
+            
+            if (plan) {
+                selectedPlan = plan;
+                const planName = plan === 'silver' ? 'Silver Plan (20% Profit)' : 'Gold Plan (50% Profit)';
+                document.getElementById('investmentModalTitle').textContent = `Invest in ${planName}`;
+                investmentPlan.value = planName;
+                
+                const minAmount = plan === 'silver' ? 10 : 120;
+                const maxAmount = plan === 'silver' ? 100 : 10000;
+                investmentAmount.min = minAmount;
+                investmentAmount.max = maxAmount;
+                investmentAmount.value = minAmount;
+                
+                updateInvestmentDetails();
+            }
+            
+            modalWalletAddress.textContent = trustWalletAddress;
+            openModal(investmentModal);
+        }
+        
+        function updateInvestmentDetails() {
+            const plan = selectedPlan;
+            const amount = parseFloat(investmentAmount.value) || 0;
+            const minAmount = plan === 'silver' ? 10 : 120;
+            const maxAmount = plan === 'silver' ? 100 : 10000;
+            
+            investmentMinMax.textContent = `Minimum: $${minAmount}, Maximum: $${maxAmount}`;
+            
+            // Calculate expected return
+            const profitPercentage = plan === 'silver' ? 0.2 : 0.5;
+            const expectedReturnValue = amount + (amount * profitPercentage);
+            expectedReturn.value = `$${expectedReturnValue.toFixed(2)}`;
+            
+            // Calculate payment date (30 days from now)
+            const today = new Date();
+            const paymentDateValue = new Date(today);
+            paymentDateValue.setDate(today.getDate() + 30);
+            paymentDate.value = paymentDateValue.toLocaleDateString();
+        }
+        
+        function updateAmountValidation() {
+            const plan = registerPlan.value;
+            const amount = parseFloat(registerAmount.value) || 0;
+            
+            if (plan === 'silver') {
+                if (amount < 10 || amount > 100) {
+                    registerAmount.setCustomValidity('Silver Plan requires amount between $10 and $100');
+                } else {
+                    registerAmount.setCustomValidity('');
+                }
+            } else if (plan === 'gold') {
+                if (amount < 120 || amount > 10000) {
+                    registerAmount.setCustomValidity('Gold Plan requires amount between $120 and $10,000');
+                } else {
+                    registerAmount.setCustomValidity('');
+                }
+            }
+        }
+        
+        async function handleLogin(e) {
+            e.preventDefault();
+            const email = document.getElementById('loginEmail').value;
+            const password = document.getElementById('loginPassword').value;
+            
+            try {
+                const userCredential = await window.firebase.signInWithEmailAndPassword(window.firebase.auth, email, password);
+                currentUser = userCredential.user;
+                closeAllModals();
+                await loadUserData(currentUser.uid);
+            } catch (error) {
+                alert('Invalid email or password: ' + error.message);
+            }
+        }
+        
+        async function handleRegister(e) {
+            e.preventDefault();
+            const name = document.getElementById('registerName').value;
+            const email = document.getElementById('registerEmail').value;
+            const password = document.getElementById('registerPassword').value;
+            const plan = document.getElementById('registerPlan').value;
+            const amount = parseFloat(document.getElementById('registerAmount').value);
+            const role = document.getElementById('registerRole').value;
+            const referralCode = document.getElementById('referralCode').value;
+            
+            // Validate plan and amount
+            if (plan === 'silver' && (amount < 10 || amount > 100)) {
+                alert('Silver Plan requires amount between $10 and $100');
+                return;
+            }
+            
+            if (plan === 'gold' && (amount < 120 || amount > 10000)) {
+                alert('Gold Plan requires amount between $120 and $10,000');
+                return;
+            }
+            
+            try {
+                const userCredential = await window.firebase.createUserWithEmailAndPassword(window.firebase.auth, email, password);
+                const user = userCredential.user;
+                const userReferralCode = 'OS' + Math.random().toString(36).substring(2, 8).toUpperCase();
+                
+                // Create user document in Firestore
+                await window.firebase.setDoc(window.firebase.doc(window.firebase.db, 'users', user.uid), {
+                    id: user.uid,
+                    name: name,
+                    email: email,
+                    role: role,
+                    balance: 0,
+                    referralCode: userReferralCode,
+                    referredBy: referralCode || null,
+                    joinDate: new Date().toISOString(),
+                    plan: plan,
+                    investmentAmount: amount
+                });
+                
+                alert('Registration successful! Please login.');
+                closeAllModals();
+                openModal(loginModal);
+            } catch (error) {
+                alert('Registration failed: ' + error.message);
+            }
+        }
+        
+        async function handleInvestment(e) {
+            e.preventDefault();
+            if (!currentUser) {
+                alert('Please login first to make an investment.');
+                return;
+            }
+            
+            const amount = parseFloat(investmentAmount.value);
+            const txHash = transactionHash.value;
+            
+            if (!txHash) {
+                alert('Please enter your transaction hash');
+                return;
+            }
+            
+            const plan = selectedPlan;
+            const minAmount = plan === 'silver' ? 10 : 120;
+            const maxAmount = plan === 'silver' ? 100 : 10000;
+            
+            if (amount < minAmount || amount > maxAmount) {
+                alert(`Amount must be between $${minAmount} and $${maxAmount}`);
+                return;
+            }
+            
+            try {
+                // Create investment in Firestore
+                const investmentId = 'inv_' + Date.now();
+                const startDate = new Date();
+                const duration = 30; // 30 days for both plans
+                const endDate = new Date(startDate.getTime() + duration * 24 * 60 * 60 * 1000);
+                const profitPercentage = plan === 'silver' ? 0.2 : 0.5;
+                const expectedReturnValue = amount + (amount * profitPercentage);
+                
+                await window.firebase.setDoc(window.firebase.doc(window.firebase.db, 'investments', investmentId), {
+                    id: investmentId,
+                    userId: currentUser.uid,
+                    userName: currentUser.name,
+                    plan: plan,
+                    amount: amount,
+                    transactionHash: txHash,
+                    startDate: startDate.toISOString(),
+                    endDate: endDate.toISOString(),
+                    status: 'pending',
+                    expectedReturn: expectedReturnValue,
+                    actualReturn: null
+                });
+                
+                // Add activity
+                await window.firebase.addDoc(window.firebase.collection(window.firebase.db, 'activities'), {
+                    userId: currentUser.uid,
+                    action: 'investment_created',
+                    date: new Date().toISOString(),
+                    details: `Created $${amount} investment in ${plan} plan`,
+                    amount: amount
+                });
+                
+                alert('Investment created successfully! It will be processed shortly.');
+                closeAllModals();
+                updateUserDashboard();
+            } catch (error) {
+                alert('Error creating investment: ' + error.message);
+            }
+        }
+        
+        async function handleLogout() {
+            try {
+                await window.firebase.signOut(window.firebase.auth);
+                currentUser = null;
+                userDashboard.style.display = 'none';
+                adminDashboard.style.display = 'none';
+                document.querySelector('header').style.display = 'block';
+                document.querySelectorAll('section').forEach(section => {
+                    section.style.display = 'block';
+                });
+                document.querySelector('footer').style.display = 'block';
+            } catch (error) {
+                console.error('Logout error:', error);
+            }
+        }
+        
+        function showUserDashboard() {
+            document.querySelector('header').style.display = 'none';
+            document.querySelectorAll('section').forEach(section => {
+                section.style.display = 'none';
+            });
+            document.querySelector('footer').style.display = 'none';
+            userDashboard.style.display = 'block';
+            updateUserDashboard();
+        }
+        
+        function showAdminDashboard() {
+            document.querySelector('header').style.display = 'none';
+            document.querySelectorAll('section').forEach(section => {
+                section.style.display = 'none';
+            });
+            document.querySelector('footer').style.display = 'none';
+            adminDashboard.style.display = 'block';
+            updateAdminDashboard();
+        }
+        
+        function showDashboardSection(section) {
+            dashboardSection.style.display = 'none';
+            investmentsSection.style.display = 'none';
+            referralsSection.style.display = 'none';
+            profileSection.style.display = 'none';
+            
+            if (section === 'dashboard') {
+                dashboardSection.style.display = 'block';
+            } else if (section === 'investments') {
+                investmentsSection.style.display = 'block';
+                updateInvestmentsSection();
+            } else if (section === 'referrals') {
+                referralsSection.style.display = 'block';
+                updateReferralsSection();
+            } else if (section === 'profile') {
+                profileSection.style.display = 'block';
+                updateProfileSection();
+            }
+        }
+        
+        function showAdminSection(section) {
+            adminDashboardSection.style.display = 'none';
+            adminUsersSection.style.display = 'none';
+            adminInvestmentsSection.style.display = 'none';
+            adminSettingsSection.style.display = 'none';
+            
+            if (section === 'dashboard') {
+                adminDashboardSection.style.display = 'block';
+            } else if (section === 'users') {
+                adminUsersSection.style.display = 'block';
+                updateAdminUsersSection();
+            } else if (section === 'investments') {
+                adminInvestmentsSection.style.display = 'block';
+                updateAdminInvestmentsSection();
+            } else if (section === 'settings') {
+                adminSettingsSection.style.display = 'block';
+                updateAdminSettingsSection();
+            }
+        }
+        
+        async function loadUserData(userId) {
+            try {
+                const docRef = window.firebase.doc(window.firebase.db, 'users', userId);
+                const docSnap = await window.firebase.getDoc(docRef);
+                
+                if (docSnap.exists()) {
+                    const userData = docSnap.data();
+                    currentUser = { ...currentUser, ...userData };
+                    
+                    if (userData.role === 'admin') {
+                        showAdminDashboard();
+                    } else {
+                        showUserDashboard();
+                    }
+                }
+            } catch (error) {
+                console.error('Error loading user data:', error);
+            }
+        }
+        
+        async function updateUserDashboard() {
+            if (!currentUser) return;
+            
+            // Update user info
+            document.getElementById('userName').textContent = currentUser.name;
+            document.getElementById('totalBalance').textContent = currentUser.balance.toFixed(2);
+            
+            try {
+                // Load user investments
+                const q = window.firebase.query(
+                    window.firebase.collection(window.firebase.db, 'investments'),
+                    window.firebase.where('userId', '==', currentUser.uid)
+                );
+                const querySnapshot = await window.firebase.getDocs(q);
+                
+                const investments = [];
+                querySnapshot.forEach((doc) => {
+                    investments.push(doc.data());
+                });
+                
+                const activeInvestments = investments.filter(inv => inv.status === 'active');
+                const totalProfit = investments
+                    .filter(inv => inv.status === 'completed')
+                    .reduce((sum, inv) => sum + (inv.actualReturn - inv.amount), 0);
+                
+                document.getElementById('activeInvestments').textContent = activeInvestments.length;
+                document.getElementById('totalProfit').textContent = totalProfit.toFixed(2);
+                
+                // Update active investments
+                activeInvestmentsList.innerHTML = '';
+                
+                activeInvestments.forEach(inv => {
+                    const row = document.createElement('tr');
+                    const planName = inv.plan === 'silver' ? 'Silver Plan' : 'Gold Plan';
+                    const statusClass = 'status-active';
+                    
+                    row.innerHTML = `
+                        <td>${planName}</td>
+                        <td>$${inv.amount.toFixed(2)}</td>
+                        <td>${new Date(inv.startDate).toLocaleDateString()}</td>
+                        <td>${new Date(inv.endDate).toLocaleDateString()}</td>
+                        <td class="${statusClass}">Active</td>
+                        <td>$${inv.expectedReturn.toFixed(2)}</td>
+                    `;
+                    
+                    activeInvestmentsList.appendChild(row);
+                });
+            } catch (error) {
+                console.error('Error loading investments:', error);
+            }
+        }
+        
+        async function updateInvestmentsSection() {
+            if (!currentUser) return;
+            
+            try {
+                const q = window.firebase.query(
+                    window.firebase.collection(window.firebase.db, 'investments'),
+                    window.firebase.where('userId', '==', currentUser.uid)
+                );
+                const querySnapshot = await window.firebase.getDocs(q);
+                
+                const allInvestmentsTable = document.getElementById('allInvestments');
+                allInvestmentsTable.innerHTML = '';
+                
+                querySnapshot.forEach((doc) => {
+                    const inv = doc.data();
+                    const row = document.createElement('tr');
+                    const planName = inv.plan === 'silver' ? 'Silver Plan' : 'Gold Plan';
+                    const statusClass = inv.status === 'pending' ? 'status-pending' : 
+                                      inv.status === 'active' ? 'status-active' : 'status-completed';
+                    const returnAmount = inv.status === 'completed' ? 
+                        `$${inv.actualReturn.toFixed(2)}` : `$${inv.expectedReturn.toFixed(2)}`;
+                    
+                    row.innerHTML = `
+                        <td>${planName}</td>
+                        <td>$${inv.amount.toFixed(2)}</td>
+                        <td>${new Date(inv.startDate).toLocaleDateString()}</td>
+                        <td>${new Date(inv.endDate).toLocaleDateString()}</td>
+                        <td class="${statusClass}">${inv.status.charAt(0).toUpperCase() + inv.status.slice(1)}</td>
+                        <td>${returnAmount}</td>
+                    `;
+                    
+                    allInvestmentsTable.appendChild(row);
+                });
+            } catch (error) {
+                console.error('Error loading investments:', error);
+            }
+        }
+        
+        async function updateReferralsSection() {
+            if (!currentUser) return;
+            
+            try {
+                // Update referral stats
+                const q = window.firebase.query(
+                    window.firebase.collection(window.firebase.db, 'users'),
+                    window.firebase.where('referredBy', '==', currentUser.referralCode)
+                );
+                const querySnapshot = await window.firebase.getDocs(q);
+                
+                const referrals = [];
+                querySnapshot.forEach((doc) => {
+                    referrals.push(doc.data());
+                });
+                
+                document.getElementById('totalReferrals').textContent = referrals.length;
+                document.getElementById('userReferralCode').textContent = currentUser.referralCode;
+                referralLink.value = `${window.location.origin}?ref=${currentUser.referralCode}`;
+                
+                // Update referral list
+                const referralList = document.getElementById('referralList');
+                referralList.innerHTML = '';
+                
+                referrals.forEach(user => {
+                    const row = document.createElement('tr');
+                    row.innerHTML = `
+                        <td>${user.name}</td>
+                        <td>${user.email}</td>
+                        <td>${new Date(user.joinDate).toLocaleDateString()}</td>
+                        <td>Active</td>
+                    `;
+                    
+                    referralList.appendChild(row);
+                });
+            } catch (error) {
+                console.error('Error loading referrals:', error);
+            }
+        }
+        
+        function updateProfileSection() {
+            if (!currentUser) return;
+            
+            document.getElementById('profileName').value = currentUser.name;
+            document.getElementById('profileEmail').value = currentUser.email;
+            document.getElementById('profileRole').value = currentUser.role.charAt(0).toUpperCase() + currentUser.role.slice(1);
+        }
+        
+        function copyReferralLink() {
+            referralLink.select();
+            document.execCommand('copy');
+            alert('Referral link copied to clipboard!');
+        }
+        
+        async function updateProfile(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('profileName').value;
+            const password = document.getElementById('profilePassword').value;
+            
+            try {
+                // Update user in Firestore
+                await window.firebase.updateDoc(window.firebase.doc(window.firebase.db, 'users', currentUser.uid), {
+                    name: name
+                });
+                
+                if (password) {
+                    await window.firebase.updatePassword(currentUser, password);
+                }
+                
+                alert('Profile updated successfully!');
+                currentUser.name = name;
+            } catch (error) {
+                alert('Error updating profile: ' + error.message);
+            }
+        }
+        
+        async function loadTrustWalletAddress() {
+            try {
+                const docRef = window.firebase.doc(window.firebase.db, 'settings', 'wallet');
+                const docSnap = await window.firebase.getDoc(docRef);
+                
+                if (docSnap.exists()) {
+                    trustWalletAddress = docSnap.data().address;
+                    trustWalletAddressElement.textContent = trustWalletAddress;
+                } else {
+                    // Create default wallet address
+                    await window.firebase.setDoc(window.firebase.doc(window.firebase.db, 'settings', 'wallet'), {
+                        address: '0x742d35Cc6634C0532925a3b8Df59C5C8B7C8b5b9'
+                    });
+                    trustWalletAddress = '0x742d35Cc6634C0532925a3b8Df59C5C8B7C8b5b9';
+                    trustWalletAddressElement.textContent = trustWalletAddress;
+                }
+            } catch (error) {
+                console.error('Error loading wallet address:', error);
+            }
+        }
+        
+        async function updateWalletAddress(e) {
+            e.preventDefault();
+            const newAddress = adminWalletAddress.value;
+            
+            if (!newAddress) {
+                alert('Please enter a wallet address');
+                return;
+            }
+            
+            try {
+                await window.firebase.updateDoc(window.firebase.doc(window.firebase.db, 'settings', 'wallet'), {
+                    address: newAddress
+                });
+                
+                trustWalletAddress = newAddress;
+                trustWalletAddressElement.textContent = newAddress;
+                alert('Wallet address updated successfully!');
+            } catch (error) {
+                alert('Error updating wallet address: ' + error.message);
+            }
+        }
+        
+        async function createNewAdmin(e) {
+            e.preventDefault();
+            const name = document.getElementById('newAdminName').value;
+            const email = document.getElementById('newAdminEmail').value;
+            const password = document.getElementById('newAdminPassword').value;
+            
+            // Check if current user is admin
+            if (currentUser.role !== 'admin') {
+                alert('Only admins can create new admin accounts.');
+                return;
+            }
+            
+            try {
+                // Check admin count (limit to 1 additional admin)
+                const q = window.firebase.query(
+                    window.firebase.collection(window.firebase.db, 'users'),
+                    window.firebase.where('role', '==', 'admin')
+                );
+                const querySnapshot = await window.firebase.getDocs(q);
+                
+                if (querySnapshot.size >= 2) { // Including current admin
+                    alert('Maximum number of admins reached. Only one additional admin is allowed.');
+                    return;
+                }
+                
+                // Create new admin user
+                const userCredential = await window.firebase.createUserWithEmailAndPassword(window.firebase.auth, email, password);
+                const user = userCredential.user;
+                
+                await window.firebase.setDoc(window.firebase.doc(window.firebase.db, 'users', user.uid), {
+                    id: user.uid,
+                    name: name,
+                    email: email,
+                    role: 'admin',
+                    balance: 0,
+                    referralCode: 'ADMIN' + Math.random().toString(36).substring(2, 6).toUpperCase(),
+                    joinDate: new Date().toISOString()
+                });
+                
+                alert('Admin account created successfully!');
+                document.getElementById('createAdminForm').reset();
+                updateAdminUsersSection();
+            } catch (error) {
+                alert('Error creating admin: ' + error.message);
+            }
+        }
+        
+        async function updateAdminDashboard() {
+            try {
+                // Load stats
+                const [usersSnapshot, investmentsSnapshot, activitiesSnapshot] = await Promise.all([
+                    window.firebase.getDocs(window.firebase.collection(window.firebase.db, 'users')),
+                    window.firebase.getDocs(window.firebase.collection(window.firebase.db, 'investments')),
+                    window.firebase.getDocs(window.firebase.query(
+                        window.firebase.collection(window.firebase.db, 'activities'),
+                        window.firebase.orderBy('date', 'desc'),
+                        window.firebase.limit(10)
+                    ))
+                ]);
+                
+                const users = [];
+                usersSnapshot.forEach(doc => users.push(doc.data()));
+                
+                const investments = [];
+                investmentsSnapshot.forEach(doc => investments.push(doc.data()));
+                
+                // Update stats
+                document.getElementById('adminTotalUsers').textContent = users.filter(u => u.role !== 'admin').length;
+                document.getElementById('adminActiveInvestments').textContent = 
+                    investments.filter(inv => inv.status === 'active').length;
+                
+                const totalFunds = investments
+                    .filter(inv => inv.status === 'active' || inv.status === 'completed')
+                    .reduce((sum, inv) => sum + inv.amount, 0);
+                document.getElementById('adminTotalFunds').textContent = totalFunds.toFixed(2);
+                
+                const pendingActions = investments.filter(inv => inv.status === 'pending').length;
+                document.getElementById('adminPendingActions').textContent = pendingActions;
+                
+                // Update upcoming payouts (within next 3 days)
+                upcomingPayouts.innerHTML = '';
+                const today = new Date();
+                const threeDaysFromNow = new Date(today);
+                threeDaysFromNow.setDate(today.getDate() + 3);
+                
+                const upcomingInvestments = investments.filter(inv => {
+                    if (inv.status !== 'active') return false;
+                    const endDate = new Date(inv.endDate);
+                    return endDate <= threeDaysFromNow && endDate >= today;
+                });
+                
+                upcomingInvestments.forEach(inv => {
+                    const user = users.find(u => u.id === inv.userId);
+                    const planName = inv.plan === 'silver' ? 'Silver Plan' : 'Gold Plan';
+                    
+                    const row = document.createElement('tr');
+                    row.innerHTML = `
+                        <td>${user ? user.name : 'Unknown'}</td>
+                        <td>${planName}</td>
+                        <td>$${inv.amount.toFixed(2)}</td>
+                        <td>$${inv.expectedReturn.toFixed(2)}</td>
+                        <td>${new Date(inv.endDate).toLocaleDateString()}</td>
+                        <td>
+                            <button class="btn btn-primary" onclick="markAsPaid('${inv.id}')">Mark as Paid</button>
+                        </td>
+                    `;
+                    
+                    upcomingPayouts.appendChild(row);
+                });
+                
+                // Update activities
+                const adminActivitiesTable = document.getElementById('adminActivities');
+                adminActivitiesTable.innerHTML = '';
+                
+                activitiesSnapshot.forEach(doc => {
+                    const activity = doc.data();
+                    const user = users.find(u => u.id === activity.userId);
+                    const row = document.createElement('tr');
+                    
+                    row.innerHTML = `
+                        <td>${user ? user.name : 'System'}</td>
+                        <td>${activity.details}</td>
+                        <td>${new Date(activity.date).toLocaleDateString()}</td>
+                        <td>${activity.amount ? `$${activity.amount.toFixed(2)}` : '-'}</td>
+                    `;
+                    
+                    adminActivitiesTable.appendChild(row);
+                });
+            } catch (error) {
+                console.error('Error loading admin dashboard:', error);
+            }
+        }
+        
+        async function updateAdminUsersSection() {
+            try {
+                const querySnapshot = await window.firebase.getDocs(window.firebase.collection(window.firebase.db, 'users'));
+                const users = [];
+                querySnapshot.forEach(doc => users.push(doc.data()));
+                
+                const investors = users.filter(user => user.role === 'investor');
+                const admins = users.filter(user => user.role === 'admin');
+                
+                // Update investors tab
+                const adminInvestorsList = document.getElementById('adminInvestorsList');
+                adminInvestorsList.innerHTML = '';
+                
+                investors.forEach(user => {
+                    const row = document.createElement('tr');
+                    row.innerHTML = `
+                        <td>${user.name}</td>
+                        <td>${user.email}</td>
+                        <td>${new Date(user.joinDate).toLocaleDateString()}</td>
+                        <td>Active</td>
+                        <td>$${user.balance.toFixed(2)}</td>
+                        <td>
+                            <button class="btn btn-outline" onclick="adminViewUser('${user.id}')">View</button>
+                            <button class="btn btn-primary" onclick="adminEditUser('${user.id}')">Edit</button>
+                        </td>
+                    `;
+                    
+                    adminInvestorsList.appendChild(row);
+                });
+                
+                // Update admins tab
+                const adminAdminsList = document.getElementById('adminAdminsList');
+                adminAdminsList.innerHTML = '';
+                
+                admins.forEach(user => {
+                    const row = document.createElement('tr');
+                    row.innerHTML = `
+                        <td>${user.name}</td>
+                        <td>${user.email}</td>
+                        <td>${new Date(user.joinDate).toLocaleDateString()}</td>
+                        <td>Active</td>
+                        <td>
+                            <button class="btn btn-outline">View</button>
+                        </td>
+                    `;
+                    
+                    adminAdminsList.appendChild(row);
+                });
+            } catch (error) {
+                console.error('Error loading users:', error);
+            }
+        }
+        
+        async function updateAdminInvestmentsSection() {
+            try {
+                const [investmentsSnapshot, usersSnapshot] = await Promise.all([
+                    window.firebase.getDocs(window.firebase.collection(window.firebase.db, 'investments')),
+                    window.firebase.getDocs(window.firebase.collection(window.firebase.db, 'users'))
+                ]);
+                
+                const investments = [];
+                investmentsSnapshot.forEach(doc => investments.push(doc.data()));
+                
+                const users = [];
+                usersSnapshot.forEach(doc => users.push(doc.data()));
+                
+                // Update pending investments
+                const adminPendingInvestments = document.getElementById('adminPendingInvestments');
+                adminPendingInvestments.innerHTML = '';
+                
+                const pendingInvestments = investments.filter(inv => inv.status === 'pending');
+                
+                pendingInvestments.forEach(inv => {
+                    const user = users.find(u => u.id === inv.userId);
+                    const planName = inv.plan === 'silver' ? 'Silver Plan' : 'Gold Plan';
+                    
+                    const row = document.createElement('tr');
+                    row.innerHTML = `
+                        <td>${user ? user.name : 'Unknown'}</td>
+                        <td>${planName}</td>
+                        <td>$${inv.amount.toFixed(2)}</td>
+                        <td>${new Date(inv.startDate).toLocaleDateString()}</td>
+                        <td>${inv.transactionHash}</td>
+                        <td>
+                            <button class="btn btn-primary" onclick="adminApproveInvestment('${inv.id}')">Approve</button>
+                            <button class="btn btn-outline" onclick="adminRejectInvestment('${inv.id}')">Reject</button>
+                        </td>
+                    `;
+                    
+                    adminPendingInvestments.appendChild(row);
+                });
+                
+                // Update active investments
+                const adminActiveInvestmentsList = document.getElementById('adminActiveInvestmentsList');
+                adminActiveInvestmentsList.innerHTML = '';
+                
+                const activeInvestments = investments.filter(inv => inv.status === 'active');
+                
+                activeInvestments.forEach(inv => {
+                    const user = users.find(u => u.id === inv.userId);
+                    const planName = inv.plan === 'silver' ? 'Silver Plan' : 'Gold Plan';
+                    
+                    const row = document.createElement('tr');
+                    row.innerHTML = `
+                        <td>${user ? user.name : 'Unknown'}</td>
+                        <td>${planName}</td>
+                        <td>$${inv.amount.toFixed(2)}</td>
+                        <td>${new Date(inv.startDate).toLocaleDateString()}</td>
+                        <td>${new Date(inv.endDate).toLocaleDateString()}</td>
+                        <td>$${inv.expectedReturn.toFixed(2)}</td>
+                        <td>
+                            <button class="btn btn-primary" onclick="markAsPaid('${inv.id}')">Mark as Paid</button>
+                        </td>
+                    `;
+                    
+                    adminActiveInvestmentsList.appendChild(row);
+                });
+                
+                // Update completed investments
+                const adminCompletedInvestments = document.getElementById('adminCompletedInvestments');
+                adminCompletedInvestments.innerHTML = '';
+                
+                const completedInvestments = investments.filter(inv => inv.status === 'completed');
+                
+                completedInvestments.forEach(inv => {
+                    const user = users.find(u => u.id === inv.userId);
+                    const planName = inv.plan === 'silver' ? 'Silver Plan' : 'Gold Plan';
+                    
+                    const row = document.createElement('tr');
+                    row.innerHTML = `
+                        <td>${user ? user.name : 'Unknown'}</td>
+                        <td>${planName}</td>
+                        <td>$${inv.amount.toFixed(2)}</td>
+                        <td>$${inv.actualReturn.toFixed(2)}</td>
+                        <td>${new Date(inv.endDate).toLocaleDateString()}</td>
+                    `;
+                    
+                    adminCompletedInvestments.appendChild(row);
+                });
+            } catch (error) {
+                console.error('Error loading investments:', error);
+            }
+        }
+        
+        function updateAdminSettingsSection() {
+            // Load current wallet address
+            adminWalletAddress.value = trustWalletAddress;
+        }
+        
+        function checkAuthState() {
+            window.firebase.onAuthStateChanged(window.firebase.auth, (user) => {
+                if (user) {
+                    currentUser = user;
+                    loadUserData(user.uid);
+                }
+            });
+        }
+        
+        // Admin functions
+        async function adminApproveInvestment(investmentId) {
+            try {
+                await window.firebase.updateDoc(window.firebase.doc(window.firebase.db, 'investments', investmentId), {
+                    status: 'active'
+                });
+                
+                // Get investment details
+                const docSnap = await window.firebase.getDoc(window.firebase.doc(window.firebase.db, 'investments', investmentId));
+                const investment = docSnap.data();
+                
+                // Update user balance
+                await window.firebase.updateDoc(window.firebase.doc(window.firebase.db, 'users', investment.userId), {
+                    balance: window.firebase.increment(investment.amount)
+                });
+                
+                // Add activity
+                await window.firebase.addDoc(window.firebase.collection(window.firebase.db, 'activities'), {
+                    userId: currentUser.uid,
+                    action: 'investment_approved',
+                    date: new Date().toISOString(),
+                    details: `Approved $${investment.amount} investment`,
+                    amount: investment.amount
+                });
+                
+                alert('Investment approved successfully!');
+                updateAdminInvestmentsSection();
+                updateAdminDashboard();
+                
+                // In a real application, this would send an email notification
+                console.log(`Email sent to admin: Investment of $${investment.amount} approved`);
+            } catch (error) {
+                alert('Error approving investment: ' + error.message);
+            }
+        }
+        
+        async function adminRejectInvestment(investmentId) {
+            try {
+                await window.firebase.updateDoc(window.firebase.doc(window.firebase.db, 'investments', investmentId), {
+                    status: 'rejected'
+                });
+                
+                // Add activity
+                await window.firebase.addDoc(window.firebase.collection(window.firebase.db, 'activities'), {
+                    userId: currentUser.uid,
+                    action: 'investment_rejected',
+                    date: new Date().toISOString(),
+                    details: `Rejected investment`,
+                });
+                
+                alert('Investment rejected!');
+                updateAdminInvestmentsSection();
+                updateAdminDashboard();
+            } catch (error) {
+                alert('Error rejecting investment: ' + error.message);
+            }
+        }
+        
+        async function markAsPaid(investmentId) {
+            try {
+                const docSnap = await window.firebase.getDoc(window.firebase.doc(window.firebase.db, 'investments', investmentId));
+                const investment = docSnap.data();
+                
+                await window.firebase.updateDoc(window.firebase.doc(window.firebase.db, 'investments', investmentId), {
+                    status: 'completed',
+                    actualReturn: investment.expectedReturn
+                });
+                
+                // Update user balance
+                await window.firebase.updateDoc(window.firebase.doc(window.firebase.db, 'users', investment.userId), {
+                    balance: window.firebase.increment(investment.actualReturn)
+                });
+                
+                // Add activity
+                await window.firebase.addDoc(window.firebase.collection(window.firebase.db, 'activities'), {
+                    userId: currentUser.uid,
+                    action: 'investment_completed',
+                    date: new Date().toISOString(),
+                    details: `Paid out $${investment.actualReturn}`,
+                    amount: investment.actualReturn
+                });
+                
+                alert('Investment marked as paid!');
+                updateAdminInvestmentsSection();
+                updateAdminDashboard();
+                
+                // In a real application, this would send an email notification
+                console.log(`Email sent to admin: Payment of $${investment.actualReturn} completed`);
+            } catch (error) {
+                alert('Error marking investment as paid: ' + error.message);
+            }
+        }
+
+        // Check for referral code in URL
+        window.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const refCode = urlParams.get('ref');
+            
+            if (refCode) {
+                document.getElementById('referralCode').value = refCode;
+            }
+        });
+    </script>
+</body>
+</html>
